@@ -1,0 +1,428 @@
+canonical_identifier: bkk:krp/KR3em034/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3em034/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 喉科金鑰全書
+  identifiers:
+    krp: KR3em034
+  tags:
+    kr-categories: KR3em
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3em034.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3em034_000-jc.yaml, hash: 'sha256:ad9c10d9a7107e92cb5615410062bd2947ccf20aef44cd3942220d181590bb8e'}
+  - {seq: 1, filename: KR3em034_001-jc.yaml, hash: 'sha256:266c95175f86b1dd959a98cfd96a6421e3cf43087efaa1c20019c410ee5a33ba'}
+  - {seq: 3, filename: KR3em034_003-jc.yaml, hash: 'sha256:58ae147ddec459c023e7a980c3fe8958c635e900377b6cd05a696d25833b63be'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3em034_000-jc.markers.yaml, hash: 'sha256:ce80cb7673e9979d2572c924c0e13cef94ef8292c822e3c4a92eabcb4dfbeac3'}
+  - {seq: 1, role: markers, filename: assets/KR3em034_001-jc.markers.yaml, hash: 'sha256:e749ce5d8a30304b90f7c75b5efbf706db6ca52f0fc6bd1c160a6993b9a6fe65'}
+  - {seq: 3, role: markers, filename: assets/KR3em034_003-jc.markers.yaml, hash: 'sha256:530f99d1f8923bd21254ceeb26180c30bb566c4e5438229e869ec68a501f403d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3em034_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 238
+  label: 序一
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3em034_jc_000-d3.h1s1
+    span:
+    - front
+    - 238
+    - 701
+  label: 序二
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3em034_jc_000-d4.h1s1
+    span:
+    - front
+    - 701
+    - 1164
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3em034_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 766
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6.h1s1
+    span:
+    - body
+    - 0
+    - 6932
+  label: 上卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d2
+    span:
+    - body
+    - 2
+    - 206
+  label: 喉病經脈循行考
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d3
+    span:
+    - body
+    - 206
+    - 519
+  label: 喉病下寒上熱考
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d4
+    span:
+    - body
+    - 519
+    - 639
+  label: 喉病在氣在血考
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d5
+    span:
+    - body
+    - 639
+    - 790
+  label: 白喉熱證現相表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d6
+    span:
+    - body
+    - 790
+    - 877
+  label: 白喉寒證現相表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d7
+    span:
+    - body
+    - 877
+    - 1000
+  label: 白喉危證現相表專指熱證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d8
+    span:
+    - body
+    - 1000
+    - 1019
+  label: 白喉邪退現相表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d9
+    span:
+    - body
+    - 1019
+    - 1115
+  label: 白喉與爛喉痧辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d10
+    span:
+    - body
+    - 1115
+    - 1212
+  label: 爛喉瘀與陰火辨
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d11
+    span:
+    - body
+    - 1212
+    - 1362
+  label: 甘平藥調度表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d12
+    span:
+    - body
+    - 1362
+    - 1506
+  label: 苦平藥調度表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d13
+    span:
+    - body
+    - 1506
+    - 1584
+  label: 甘溫藥調度表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d14
+    span:
+    - body
+    - 1584
+    - 1791
+  label: 辛溫藥調度表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d15
+    span:
+    - body
+    - 1791
+    - 1960
+  label: 喉科針灸穴法表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d16
+    span:
+    - body
+    - 1960
+    - 2015
+  label: 喉科禁忌等藥表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d17
+    span:
+    - body
+    - 2015
+    - 2111
+  label: 喉科誤表解藥表
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d18
+    span:
+    - body
+    - 2111
+    - 5461
+  label: 咽喉說諦問答
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d19
+    span:
+    - body
+    - 5461
+    - 6054
+  label: 一陰一陽結謂之喉痹論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d20
+    span:
+    - body
+    - 6054
+    - 6651
+  label: 幼科天干地漏變為白喉證論冶
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em034_jc_001-d6d21
+    span:
+    - body
+    - 6651
+    - 6932
+  label: 產婦氣滯血凝患陰火喉證論治
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.h1s1
+    span:
+    - body
+    - 0
+    - 10360
+  label: 下卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7d2
+    span:
+    - body
+    - 2
+    - 2929
+  label: 實火門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d2d4
+    span:
+    - body
+    - 59
+    - 1596
+  label: 內用服藥驅邪隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d2d5
+    span:
+    - body
+    - 1596
+    - 2929
+  label: 外用吹藥斬關隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7d3
+    span:
+    - body
+    - 2929
+    - 4507
+  label: 虛火門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d3d4
+    span:
+    - body
+    - 2969
+    - 4141
+  label: 內用服藥潛龍隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d3d5
+    span:
+    - body
+    - 4141
+    - 4507
+  label: 外用吹藥降龍隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7d4
+    span:
+    - body
+    - 4507
+    - 6654
+  label: 熱疫門專主白喉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d4d4
+    span:
+    - body
+    - 4598
+    - 6200
+  label: 內用服藥肅清隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d4d5
+    span:
+    - body
+    - 6200
+    - 6654
+  label: 外用吹藥燙平隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7d5
+    span:
+    - body
+    - 6654
+    - 10360
+  label: 寒疫門通治陰寒喉痹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d5d4
+    span:
+    - body
+    - 6988
+    - 7963
+  label: 內用服藥扶陽隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d5d5
+    span:
+    - body
+    - 7963
+    - 8243
+  label: 外用吹藥消陰隊
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d5d6
+    span:
+    - body
+    - 8243
+    - 8984
+  label: 祝由科治喉神符式
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3em034_jc_003-d7.d5d7
+    span:
+    - body
+    - 8984
+    - 10360
+  label: 附鼠疫辨正論異
+  type: section
+  level: 3
+hash: sha256:39cf1323cd3fafc0fe5e323557e3c2e86770457552cc4e6ccfd53ab8405e19eb
