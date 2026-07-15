@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3em034/v1
 canonical_location: https://kanripo.org/bkk/KR3em034/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 喉科金鑰全書
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3em034_000.yaml, hash: 'sha256:ad9c10d9a7107e92cb5615410062bd2947ccf20aef44cd3942220d181590bb8e'}
-  - {seq: 1, filename: KR3em034_001.yaml, hash: 'sha256:266c95175f86b1dd959a98cfd96a6421e3cf43087efaa1c20019c410ee5a33ba'}
-  - {seq: 3, filename: KR3em034_003.yaml, hash: 'sha256:58ae147ddec459c023e7a980c3fe8958c635e900377b6cd05a696d25833b63be'}
+  - {seq: 0, filename: KR3em034_000.yaml, hash: 'sha256:946c432fd6ab9089a0ac81a7eebe530aab0e4b57741f75955a68d96b61232c4e'}
+  - {seq: 1, filename: KR3em034_001.yaml, hash: 'sha256:2344eda8ccbf711d24b13421823b71c4449912421728fc71b43803fcc9317ae7'}
+  - {seq: 3, filename: KR3em034_003.yaml, hash: 'sha256:652075612ca21bd0b4b2a8404ea8ceb8636fb408fd1d6e9b315e0ea3fb57863c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em034_000.markers.yaml, hash: 'sha256:ddabccab526b7b8339c77862e46b20fca444e94776c418cdc228e82386374e7d'}
-  - {seq: 1, role: markers, filename: assets/KR3em034_001.markers.yaml, hash: 'sha256:5db98c57966bb64d37503806194a2a7452407d7d9f7a40002d7370733c8563c3'}
-  - {seq: 3, role: markers, filename: assets/KR3em034_003.markers.yaml, hash: 'sha256:b47779953a9e316676de99d7c15f5172851f301bcd7e08d5cc220f75496396e0'}
+  - {seq: 0, role: markers, filename: assets/KR3em034_000.markers.yaml, hash: 'sha256:84e5098774973e557c7f0d1891cf04c2e7502eaf121aaa503a9e95154e0fcc53'}
+  - {seq: 1, role: markers, filename: assets/KR3em034_001.markers.yaml, hash: 'sha256:e1182e04f1905aad1d9aeed07fc41103624b54130f7166771267024da4c96120'}
+  - {seq: 3, role: markers, filename: assets/KR3em034_003.markers.yaml, hash: 'sha256:5c23746fadae6287669191300b404f56bfd73d6e9e05f070694994c475abe343'}
 table_of_contents:
 - ref:
     seq: 0
@@ -425,4 +425,7 @@ table_of_contents:
   label: 附鼠疫辨正論異
   type: section
   level: 3
-hash: sha256:7fa348e1b87c9306be4c2c0bac9ac0bb111d09ba9bee7e9cfd59960902d2e719
+hash: sha256:d967ec6fa2329a2d2229ae4be8a51642a83fe0d31f752baa6e28845db458d46c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
