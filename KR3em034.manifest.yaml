@@ -23,7 +23,7 @@ assets:
   markers:
   - {seq: 0, role: markers, filename: assets/KR3em034_000.markers.yaml, hash: 'sha256:84e5098774973e557c7f0d1891cf04c2e7502eaf121aaa503a9e95154e0fcc53'}
   - {seq: 1, role: markers, filename: assets/KR3em034_001.markers.yaml, hash: 'sha256:e1182e04f1905aad1d9aeed07fc41103624b54130f7166771267024da4c96120'}
-  - {seq: 3, role: markers, filename: assets/KR3em034_003.markers.yaml, hash: 'sha256:5c23746fadae6287669191300b404f56bfd73d6e9e05f070694994c475abe343'}
+  - {seq: 3, role: markers, filename: assets/KR3em034_003.markers.yaml, hash: 'sha256:1d284f6454e0b9728b4a66f7a99391964800b2fd1269c896598d8b57d27a3f85'}
 table_of_contents:
 - ref:
     seq: 0
@@ -425,7 +425,7 @@ table_of_contents:
   label: 附鼠疫辨正論異
   type: section
   level: 3
-hash: sha256:d967ec6fa2329a2d2229ae4be8a51642a83fe0d31f752baa6e28845db458d46c
+hash: sha256:9bb02d487b516f7bf455a7ffa8885a822d76d96d66e98a120e1ad0151703996b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

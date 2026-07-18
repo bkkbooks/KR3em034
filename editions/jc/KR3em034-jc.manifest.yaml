@@ -23,7 +23,7 @@ assets:
   markers:
   - {seq: 0, role: markers, filename: assets/KR3em034_000-jc.markers.yaml, hash: 'sha256:ce80cb7673e9979d2572c924c0e13cef94ef8292c822e3c4a92eabcb4dfbeac3'}
   - {seq: 1, role: markers, filename: assets/KR3em034_001-jc.markers.yaml, hash: 'sha256:e749ce5d8a30304b90f7c75b5efbf706db6ca52f0fc6bd1c160a6993b9a6fe65'}
-  - {seq: 3, role: markers, filename: assets/KR3em034_003-jc.markers.yaml, hash: 'sha256:530f99d1f8923bd21254ceeb26180c30bb566c4e5438229e869ec68a501f403d'}
+  - {seq: 3, role: markers, filename: assets/KR3em034_003-jc.markers.yaml, hash: 'sha256:2ce5a87c9de00031128aec25e18cbc37a45005908523d9193b94fff9bc684f58'}
 table_of_contents:
 - ref:
     seq: 0
@@ -425,4 +425,4 @@ table_of_contents:
   label: 附鼠疫辨正論異
   type: section
   level: 3
-hash: sha256:39cf1323cd3fafc0fe5e323557e3c2e86770457552cc4e6ccfd53ab8405e19eb
+hash: sha256:316335f4efcf49f540eae0decb88e4f99ab5a0f8850515a1605d1fc254ffb230
