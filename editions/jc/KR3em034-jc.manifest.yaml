@@ -17,11 +17,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3em034_000-jc.yaml, hash: 'sha256:ad9c10d9a7107e92cb5615410062bd2947ccf20aef44cd3942220d181590bb8e'}
+  - {seq: 0, filename: KR3em034_000-jc.yaml, hash: 'sha256:2ef8bb17bfd3827521decd9b34763dfb162aca8c5e6e86ed30fac511a0dcf442'}
   - {seq: 1, filename: KR3em034_001-jc.yaml, hash: 'sha256:266c95175f86b1dd959a98cfd96a6421e3cf43087efaa1c20019c410ee5a33ba'}
   - {seq: 3, filename: KR3em034_003-jc.yaml, hash: 'sha256:58ae147ddec459c023e7a980c3fe8958c635e900377b6cd05a696d25833b63be'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em034_000-jc.markers.yaml, hash: 'sha256:ce80cb7673e9979d2572c924c0e13cef94ef8292c822e3c4a92eabcb4dfbeac3'}
+  - {seq: 0, role: markers, filename: assets/KR3em034_000-jc.markers.yaml, hash: 'sha256:3293b5287baa23a9a9783c227b540c083a885d7fad16634f4a96dfeeb5716d73'}
   - {seq: 1, role: markers, filename: assets/KR3em034_001-jc.markers.yaml, hash: 'sha256:e749ce5d8a30304b90f7c75b5efbf706db6ca52f0fc6bd1c160a6993b9a6fe65'}
   - {seq: 3, role: markers, filename: assets/KR3em034_003-jc.markers.yaml, hash: 'sha256:2ce5a87c9de00031128aec25e18cbc37a45005908523d9193b94fff9bc684f58'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em034_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 238
   label: 序一
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em034_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 238
     - 701
   label: 序二
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em034_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 701
     - 1164
   label: 自序
@@ -60,8 +60,8 @@ table_of_contents:
     marker_id: KR3em034_jc_000-d5.h1s1
     span:
     - body
-    - 0
-    - 766
+    - 1164
+    - 1930
   label: 凡例
   type: section
   level: 1
@@ -425,4 +425,4 @@ table_of_contents:
   label: 附鼠疫辨正論異
   type: section
   level: 3
-hash: sha256:316335f4efcf49f540eae0decb88e4f99ab5a0f8850515a1605d1fc254ffb230
+hash: sha256:0efc35618e862c8319fc021b5ddeb3506fa7f824c9e682e0749a551a5170848e
